@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"d:\\\\.claude\\\\projects\\\\跑团\\\\client\\\\src\" && mkdir -p types stores hooks utils/components/ui components/layout components/home components/room components/chat components/dice components/character components/map components/combat data)",
+      "Bash(npm install *)"
+    ],
+    "additionalDirectories": [
+      "d:\\.claude\\projects\\跑团\\client\\src"
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@theme {
+  --color-parchment: #f5f0e8;
+  --color-parchment-dark: #e8e0d0;
+  --color-ink: #2c2416;
+  --color-ink-light: #5c4c2c;
+  --color-dragon-red: #c0392b;
+  --color-dragon-gold: #d4a017;
+  --color-magic-purple: #6c3483;
+  --color-nature-green: #27ae60;
+}
+
+body {
+  background-color: #030712;
+  color: #f3f4f6;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #4a4a5a;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6a6a7a;
+}
+
+/* ─── Reusable component classes ─── */
+.dnd-input {
+  background-color: #1f2937;
+  border: 1px solid #4b5563;
+  border-radius: 0.25rem;
+  padding: 0.5rem 0.75rem;
+  color: #f3f4f6;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.dnd-input:focus {
+  border-color: #d4a017;
+  outline: none;
+  box-shadow: 0 0 0 1px #d4a017;
+}
+.dnd-input::placeholder {
+  color: #6b7280;
+}
+
+.dnd-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+.dnd-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dnd-btn-primary {
+  background-color: #d4a017;
+  color: #111827;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(212, 160, 23, 0.2);
+  border: none;
+  cursor: pointer;
+}
+.dnd-btn-primary:hover {
+  background-color: #f59e0b;
+}
+.dnd-btn-primary:active {
+  transform: scale(0.95);
+}
+.dnd-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dnd-btn-secondary {
+  background-color: #374151;
+  color: #e5e7eb;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  border: 1px solid #4b5563;
+  cursor: pointer;
+}
+.dnd-btn-secondary:hover {
+  background-color: #4b5563;
+}
+.dnd-btn-secondary:active {
+  transform: scale(0.95);
+}
+.dnd-btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dnd-btn-danger {
+  background-color: rgba(127, 29, 29, 0.5);
+  color: #fca5a5;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  border: 1px solid #991b1b;
+  cursor: pointer;
+}
+.dnd-btn-danger:hover {
+  background-color: rgba(153, 27, 27, 0.5);
+}
+.dnd-btn-danger:active {
+  transform: scale(0.95);
+}
+.dnd-btn-danger:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dnd-panel {
+  background-color: #111827;
+  border: 1px solid #374151;
+  border-radius: 0.5rem;
+}
+
+.dnd-card {
+  background-color: rgba(31, 41, 55, 0.8);
+  backdrop-filter: blur(8px);
+  border: 1px solid #374151;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+
+.text-shadow-glow {
+  text-shadow: 0 0 10px currentColor;
+}
